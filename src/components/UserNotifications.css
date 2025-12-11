@@ -1,0 +1,41 @@
+.notifications-container {
+  position: relative;
+}
+
+.notif-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  position: relative;
+}
+
+.badge {
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 5px;
+  border-radius: 50%;
+  position: absolute;
+  top: -5px;
+  right: -10px;
+}
+
+.user-notif-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: white;
+  width: 260px;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+  z-index: 999;
+}
+
+.user-notif-item {
+  background: #f2f7ff;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}

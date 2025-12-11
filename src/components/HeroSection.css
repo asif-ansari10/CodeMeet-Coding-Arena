@@ -1,0 +1,130 @@
+/* === HERO SECTION === */
+.hero-section {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full screen height */
+  width: 100%;
+  padding: 0 80px;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Container centers both sides */
+.hero-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+/* === LEFT SIDE TEXT === */
+.hero-text {
+  flex: 1;
+  min-width: 320px;
+}
+
+.hero-text h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  display: block;
+  font-weight: 800;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #e6e6e6;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* === BUTTONS === */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn-primary {
+  background: #6c7ff8;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(108, 127, 248, 0.3);
+}
+
+.btn-primary:hover {
+  background: #5b6ee5;
+  box-shadow: 0 6px 14px rgba(108, 127, 248, 0.4);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50px;
+  padding: 14px 30px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* === RIGHT SIDE CODE BOX === */
+.hero-code {
+  flex: 1;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+  padding: 50px 40px;
+  font-family: "Courier New", monospace;
+  font-size: 1.15rem;
+  color: #00ff88;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: left;
+  max-width: 500px;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .hero-section {
+    padding: 40px 20px;
+    height: auto; /* for small screens, allow scroll */
+  }
+
+  .hero-text h1 {
+    font-size: 2.8rem;
+  }
+
+  .hero-code {
+    width: 90%;
+    font-size: 1rem;
+  }
+}

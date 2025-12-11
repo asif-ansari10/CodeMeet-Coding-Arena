@@ -1,0 +1,256 @@
+/* ===========================
+   Notification Container
+=========================== */
+.notifications-container {
+  position: relative;
+  display: inline-block;
+  margin-right: 20px;
+}
+
+/* ===========================
+   Bell Button
+=========================== */
+.notif-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+  position: relative;
+}
+
+.badge {
+  background: #ff3b3b;
+  color: white;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 12px;
+  position: absolute;
+  top: -5px;
+  right: -10px;
+}
+
+/* ===========================
+   Dropdown
+=========================== */
+.notif-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  min-width: 320px;
+  max-width: 420px;
+  max-height: 420px;
+  overflow-y: auto;
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+/* ===========================
+   Item Base
+=========================== */
+.notif-item {
+  position: relative;
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Greyed while processing */
+.notif-item.processing {
+  opacity: 0.5;
+  filter: grayscale(40%);
+}
+
+/* Prevent clicks */
+.notif-item.processing * {
+  pointer-events: none;
+}
+
+/* ===========================
+   Revoked Style
+=========================== */
+.notif-item.revoked {
+  background: #fff6f6;
+  border-left: 4px solid #ffb3b3;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+.notif-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.accept-btn,
+.reject-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Accept & Reject colors */
+.accept-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.reject-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+/* Disabled (during loading) */
+.accept-btn.loading,
+.reject-btn.loading,
+.accept-btn:disabled,
+.reject-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ===========================
+   Loader Spinner
+=========================== */
+.btn-spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  animation: spin 0.7s linear infinite;
+  margin: auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Processing overlay (optional visual cue) */
+.notif-processing-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.4);
+  border-radius: 10px;
+}
+
+.notifications-container {
+  position: relative;
+  display: inline-block;
+}
+
+.notif-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.badge {
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 7px;
+  font-size: 12px;
+  position: absolute;
+  top: -5px;
+  right: -8px;
+}
+
+.notif-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  width: 340px;
+  background: white;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notif-item {
+  background: #f9f9f9;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.notif-item.processing {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+.notif-processing-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.5);
+  border-radius: 10px;
+}
+
+.shake {
+  animation: shakeAnim 0.35s ease;
+}
+
+@keyframes shakeAnim {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); }
+  75% { transform: translateX(-3px); }
+  100% { transform: translateX(0); }
+}
+
+.notif-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.accept-btn, .reject-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.accept-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.reject-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.accept-btn.loading,
+.reject-btn.loading {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-spinner {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
